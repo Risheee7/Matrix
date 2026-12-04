@@ -1,0 +1,6 @@
+{
+  "name": "CarPanel Bridge",
+  "description": "Connect to your car Android head unit via USB or Wireless ADB to monitor live hardware telemetry, convert APK packages to car-ready extensions, and deploy apps directly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
